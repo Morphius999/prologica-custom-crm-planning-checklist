@@ -4,7 +4,9 @@ A clean, lightweight static checklist tool that helps business owners plan a cus
 
 The checklist helps define CRM goals, customer data, sales pipeline needs, lead management, contact management, follow-up tracking, reporting, integrations, permissions, and security before building or upgrading a CRM system.
 
-Live Demo: Coming soon
+Live Demo: https://morphius999.github.io/prologica-custom-crm-planning-checklist/
+
+This free checklist was created by Pro Logica to help business owners plan a custom CRM system before starting development.
 
 Built by Pro Logica: https://www.prologica.ai
 
